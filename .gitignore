@@ -3,8 +3,12 @@ __pycache__/
 *.pyc
 
 # Virtual environment
+.env
+.env.*
+!.env.example
+.venv/
 venv/
-.env/
+env/
 
 # OS files
 .DS_Store
